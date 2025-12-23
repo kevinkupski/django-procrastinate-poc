@@ -1,0 +1,11 @@
+[project]
+name = "django-procrastinate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=5.2,<5.3",
+    "procrastinate[django]>=3.6.0",
+    "psycopg[binary,pool]>=3.3.2",
+]
